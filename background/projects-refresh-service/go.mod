@@ -9,7 +9,7 @@ replace github.com/diggerhq/digger/backend => ../../backend
 exclude google.golang.org/grpc/stats/opentelemetry v0.0.0-20240907200651-3ffb98b2c93a
 
 require (
-	github.com/diggerhq/digger/backend v0.0.0-00010101000000-000000000000
+	github.com/diggerhq/digger/backend v0.0.0-20260207161517-54070bc6fdf9
 	github.com/diggerhq/digger/libs v0.0.0-00010101000000-000000000000
 )
 
@@ -104,6 +104,7 @@ require (
 	github.com/fatih/color v1.16.0 // indirect
 	github.com/felixge/httpsnoop v1.0.4 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.4 // indirect
+	github.com/getsentry/sentry-go v0.29.0 // indirect
 	github.com/gin-contrib/sse v0.1.0 // indirect
 	github.com/gin-gonic/gin v1.10.0 // indirect
 	github.com/go-errors/errors v1.4.2 // indirect
